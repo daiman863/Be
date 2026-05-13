@@ -1,0 +1,7 @@
+streamlit==1.28.1
+yfinance==0.2.32
+plotly==5.17.0
+pandas==2.1.1
+numpy==1.26.0
+ta-lib==0.4.28
+python-dateutil==2.8.2
